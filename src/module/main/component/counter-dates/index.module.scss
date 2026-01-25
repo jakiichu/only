@@ -14,9 +14,10 @@
     gap: 80px;
 
     margin: 0 20px;
-    border-bottom: 1px solid rgba($black-blue, 025);
-
+    border-bottom: none;
     @media (max-width: 768px) {
+      border-bottom: 1px solid rgba($black-blue, 0.25);
+
       position: static;
       font-size: 80px;
       justify-content: center;

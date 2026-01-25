@@ -6,6 +6,7 @@ interface ICirclePointItemProps {
     pointsRef: RefObject<HTMLDivElement[]>
     currentStage: number;
     rotation: number;
+    currentRotation: number;
 
     onClick(index: number): void
 

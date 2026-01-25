@@ -10,9 +10,10 @@ const CirclePointItem = ({
                              onEnter,
                              currentStage,
                              onClick,
+                             currentRotation,
                              rotation
                          }: ICirclePointItemProps): ReactNode => {
-    const angle = index * 60 + rotation
+    const angle = index * currentRotation + rotation
 
     const handleEnter = () => {
         if (index === currentStage) return

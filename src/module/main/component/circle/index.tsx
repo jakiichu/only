@@ -16,8 +16,11 @@ const Circle = (): ReactNode => {
     const currentStage = useSelector((state: RootState) => state.counter.stage)
     const dispatch = useDispatch();
 
+    const [isDisable, setIsDisable] = useState(false);
+
 
     const onEnter = (index: number) => {
+        if (isDisable) return
         const el = pointsRef.current[index];
         const span = el.querySelector('span');
         const p = el.querySelector('p');
@@ -41,6 +44,7 @@ const Circle = (): ReactNode => {
     };
 
     const onLeave = (index: number) => {
+        if (isDisable) return
         const el = pointsRef.current[index];
         const span = el.querySelector('span');
         const p = el.querySelector('p');
@@ -64,10 +68,9 @@ const Circle = (): ReactNode => {
 
     };
 
-    const [isDisable, setIsDisable] = useState(false);
 
     const handleRotate = ({prev, index}: IEmitter["handle-click"]) => {
-        setIsDisable(isDisable)
+        setIsDisable(true)
         if (isDisable) return
 
         const circle = document.getElementById('circle');
@@ -125,6 +128,7 @@ const Circle = (): ReactNode => {
             <div className={style.inner}>
                 {items.map((value, index) =>
                     <CirclePointItem
+                        currentRotation={360 / (items.length)}
                         rotation={BASE_ANGLE}
                         currentStage={currentStage}
                         onEnter={onEnter}
