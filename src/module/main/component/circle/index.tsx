@@ -17,7 +17,7 @@ const Circle = (): ReactNode => {
     const dispatch = useDispatch();
 
     const [isDisable, setIsDisable] = useState(false);
-
+    const currentRotationTurn = 360 / (items.length)
 
     const onEnter = (index: number) => {
         if (isDisable) return
@@ -77,7 +77,7 @@ const Circle = (): ReactNode => {
         const currentRotation = gsap.getProperty(circle, 'rotation') as number;
 
         gsap.to(circle, {
-            rotate: currentRotation + (prev - index) * 60,
+            rotate: currentRotation + (prev - index) * currentRotationTurn,
             duration: 0.8,
             ease: 'power2.inOut',
         });
@@ -86,7 +86,7 @@ const Circle = (): ReactNode => {
             const currentRotation = gsap.getProperty(dot, 'rotation') as number;
 
             gsap.to(dot, {
-                rotate: currentRotation - (prev - index) * 60,
+                rotate: currentRotation - (prev - index) * currentRotationTurn,
                 duration: 0.8,
                 ease: 'power2.inOut',
             });
@@ -128,7 +128,7 @@ const Circle = (): ReactNode => {
             <div className={style.inner}>
                 {items.map((value, index) =>
                     <CirclePointItem
-                        currentRotation={360 / (items.length)}
+                        currentRotation={currentRotationTurn}
                         rotation={BASE_ANGLE}
                         currentStage={currentStage}
                         onEnter={onEnter}
