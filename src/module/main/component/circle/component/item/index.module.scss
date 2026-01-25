@@ -30,7 +30,7 @@
 
 .innerText {
   position: relative;
-  transform: scale(0.217); // = 1 / 4.6 если scale родителя 4.6
+  transform: scale(0.217);
   transform-origin: center;
 
   & > span {
