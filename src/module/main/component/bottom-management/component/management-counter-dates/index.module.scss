@@ -1,0 +1,42 @@
+.managementCounterDates {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 56px;
+
+  @media (max-width: 768px) {
+    padding-left: 0;
+  }
+
+  & > p {
+    font-family: 'PT Sans';
+    font-weight: 400;
+    font-size: 14px;
+    text-align: left;
+    color: #42567a;
+  }
+
+  & > div {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    & > button {
+      width: 50px;
+      height: 50px;
+      border-radius: 99999px;
+      border: 1px solid rgba($black-blue, 0.5);
+
+      display: flex;
+      align-items: center;
+
+      &:disabled {
+        opacity: 0.5;
+      }
+
+      & > svg {
+        margin: auto;
+      }
+    }
+  }
+}

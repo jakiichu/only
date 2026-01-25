@@ -1,0 +1,31 @@
+.header {
+  position: absolute;
+  top: 170px;
+  left: -1px;
+  padding-left: 78px;
+  border-left: 5px solid;
+  border-image: linear-gradient(to bottom, $accent-blue, $accent-pink) 1;
+  font-family: 'PT Sans';
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.2000000476837158;
+  text-align: left;
+  color: #42567a;
+  width: 355px;
+
+
+  @media (max-width: 1024px) {
+    top: 100px;
+  }
+
+  @media (max-width: 768px) {
+    border: none;
+    top: 60px;
+    left: 20px;
+    position: static;
+    padding-left: 20px;
+    font-size: 20px;
+    width: 124px;
+
+  }
+}

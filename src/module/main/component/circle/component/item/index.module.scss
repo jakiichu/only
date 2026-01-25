@@ -1,0 +1,55 @@
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+
+}
+
+.point {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: 12px;
+  height: 12px;
+  background: #1f2a44;
+  border-radius: 9999px;
+  outline: 0.01px solid transparent;
+  outline-offset: -0.01px;
+  cursor: pointer;
+}
+
+
+.pointWrapper {
+  z-index: 100;
+  width: 40px;
+  height: 40px;
+}
+
+
+.innerText {
+  position: relative;
+  transform: scale(0.217); // = 1 / 4.6 если scale родителя 4.6
+  transform-origin: center;
+
+  & > span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 100%);
+  }
+
+  & > p {
+    position: absolute;
+    top: 20px;
+    left: 56px;
+    opacity: 0;
+    font-family: 'PT Sans';
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    color: #42567a;
+  }
+}

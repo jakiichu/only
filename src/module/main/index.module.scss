@@ -1,0 +1,68 @@
+.mainWrapper {
+  padding-left: 320px;
+  padding-right: 160px;
+
+  @media (max-width: 1440px) {
+    padding: 0;
+  }
+
+
+  & > div {
+    height: 100vh;
+    border-left: 1px solid rgba($black-blue, .25);
+    border-right: 1px solid rgba($black-blue, .25);
+
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      background: rgba($black-blue, .25);
+
+      @media (max-width: 768px) {
+        background: transparent;
+      }
+    }
+
+    &::before {
+      z-index: -10;
+      width: 1px;
+      height: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &::after {
+      z-index: -10;
+
+      height: 1px;
+      width: 100%;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+  }
+}
+
+.flex {
+
+  @media (max-width: 768px) {
+    padding-top: 56px;
+
+    display: flex;
+    gap: 56px;
+    flex-direction: column;
+  }
+}
+
+
+.swiper {
+  display: none !important;
+  @media (max-width: 768px) {
+    display: flex !important;
+    padding: 0 20px;
+    margin-top: 20px;
+  }
+}
+

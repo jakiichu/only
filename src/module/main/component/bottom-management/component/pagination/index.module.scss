@@ -1,0 +1,28 @@
+.paginationWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+}
+
+.paginationItem {
+  padding: 5px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+
+  &[aria-checked="true"] {
+    & > div {
+      background-color: $black-blue;
+    }
+  }
+
+  & > div {
+    width: 6px;
+    height: 6px;
+    background-color: rgba($black-blue, 0.25);
+    border-radius: 9999px;
+
+  }
+
+
+}

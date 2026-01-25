@@ -1,0 +1,72 @@
+.zIndex {
+  z-index: -1;
+}
+
+.counterDates {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  & > div {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+
+    margin: 0 20px;
+    border-bottom: 1px solid rgba($black-blue, 025);
+
+    @media (max-width: 768px) {
+      position: static;
+      font-size: 80px;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+
+  @media (max-width: 1440px) {
+    gap: 40px;
+  }
+
+  @media (max-width: 768px) {
+    position: static;
+    font-size: 80px;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+
+    transform: none;
+
+
+  }
+}
+
+
+.item {
+  font-family: 'PT Sans';
+  font-weight: 700;
+  font-size: 200px;
+  line-height: 160px;
+  letter-spacing: -0.02em;
+  text-align: center;
+
+  @media (max-width: 1440px) {
+    font-size: 140px;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 80px;
+  }
+}
+
+.leftItem {
+  color: $iris-100;
+
+}
+
+.rightItem {
+  color: $fuschia-100;
+}
+
+

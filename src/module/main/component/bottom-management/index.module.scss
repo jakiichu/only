@@ -1,0 +1,32 @@
+.bottomManagement {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+
+}
+
+.bottomMediaFlex {
+  @media (max-width: 768px) {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+  }
+}
+
+.pagination {
+  display: none !important;
+
+  @media (max-width: 768px) {
+    display: flex !important;
+  }
+}
+
+.swiper {
+  @media (max-width: 768px) {
+    display: none !important;
+  }
+}
